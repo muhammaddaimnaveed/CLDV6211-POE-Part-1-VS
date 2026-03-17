@@ -1,0 +1,47 @@
+﻿@model EventEaseMVC.Models.Venue
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create Venue</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Location" class="control-label"></label>
+                <input asp-for="Location" class="form-control" />
+                <span asp-validation-for="Location" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Capacity" class="control-label"></label>
+                <input asp-for="Capacity" class="form-control" />
+                <span asp-validation-for="Capacity" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Image" class="control-label"></label>
+                <input asp-for="Image" class="form-control" placeholder="https://picsum.photos/150" />
+                <span asp-validation-for="Image" class="text-danger"></span>
+
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" /> 
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
+<style>
+    body {
+        background: linear-gradient(135deg, #f4f6f9, #e9f2ff);
+    }
+</style>
+
+

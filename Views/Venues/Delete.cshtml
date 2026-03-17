@@ -1,0 +1,48 @@
+﻿@model EventEaseMVC.Models.Venue
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1>Delete Venue</h1>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Location)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Location)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Capacity)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Capacity)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Image)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Image)
+        </dd>
+    </dl>
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="VenueID" />
+        <input type="submit" value="Delete" class="btn btn-primary" /> 
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </form>
+</div>
+<style>
+    body {
+        background: linear-gradient(135deg, #f4f6f9, #e9f2ff);
+    }
+</style>

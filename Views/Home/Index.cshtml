@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container text-center mt-5">
+
+    <h1 class="display-5 mb-4 fw-semibold">EventEase Venue Booking System</h1>
+    <p class="mb-5 fw-semibold" style="font-size: 1.10rem;">Select an option below to manage the system.</p>
+
+    <div class="row justify-content-center g-4">
+
+        <div class="col-md-4">
+            <div class="card bg-light shadow-sm h-100">
+                <div class="card-body">
+                    <h4 class="card-title mb-3">Venues</h4>
+                    <p class="card-text">View and manage all venues.</p>
+                    <a asp-controller="Venues" asp-action="Index" class="btn btn-primary">
+                        Go to Venues
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card bg-light shadow-sm h-100">
+                <div class="card-body">
+                    <h4 class="card-title mb-3">Events</h4>
+                    <p class="card-text">Create and manage events.</p>
+                    <a asp-controller="Events" asp-action="Index" class="btn btn-primary">
+                        Go to Events
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card bg-light shadow-sm h-100">
+                <div class="card-body">
+                    <h4 class="card-title mb-3">Bookings</h4>
+                    <p class="card-text">Manage venue bookings.</p>
+                    <a asp-controller="Bookings" asp-action="Index" class="btn btn-primary">
+                        Go to Bookings
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #f4f6f9, #e9f2ff);
+    }
+</style>
